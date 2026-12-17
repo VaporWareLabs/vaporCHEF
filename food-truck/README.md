@@ -1,8 +1,8 @@
 # Food truck
 
-## Saturday pasta pop-up
+## [Italian](Italian/)
 
-Start with [Signature Puttanesca](puttanesca.md) for people who love big flavors. Offer a milder pomodoro alongside it. Both use tomatoes, olive oil and garlic. Keep the anchovies specific to the puttanesca.
+Start with [Signature Puttanesca](Italian/puttanesca.md) for people who love big flavors. Offer a milder pomodoro alongside it. Both use tomatoes, olive oil and garlic. Keep the anchovies specific to the puttanesca.
 
 ### Proposed menu
 
